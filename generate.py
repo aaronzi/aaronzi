@@ -44,9 +44,10 @@ REPOS = {
     "java": ("basyx-java-server-sdk", "BaSyx Java Server SDK", ("AAS servers and building blocks", "for Java."), lambda n: n in JAVA_IMAGES, "Java"),
 }
 
+# No background colour: the cards stay transparent, so they fit every GitHub theme.
 THEMES = {
-    "light": dict(bg="#ffffff", panel="#f6f8fa", line="#d0d7de", ink="#1f2328", dim="#59636e", accent="#257de0", live="#008a17", aas="aas-light"),
-    "dark": dict(bg="#0d1117", panel="#151b23", line="#3d444d", ink="#f0f6fc", dim="#9198a1", accent="#338ced", live="#0aac23", aas="aas-dark"),
+    "light": dict(line="#d0d7de", ink="#1f2328", dim="#59636e", accent="#257de0", live="#008a17", aas="aas-light"),
+    "dark": dict(line="#3d444d", ink="#f0f6fc", dim="#9198a1", accent="#338ced", live="#0aac23", aas="aas-dark"),
 }
 
 
@@ -149,7 +150,7 @@ text {{ font: {15 if w == WIDE else 14}px ui-monospace, SFMono-Regular, Menlo, C
 .mini-name {{ font-size: 12.5px; font-weight: 700 }}
 .tag {{ font-size: 12px; font-weight: 700; fill: {t['accent']} }}
 .box {{ fill: none; stroke: {t['accent']} }}
-.panel {{ fill: {t['panel']} }}
+.panel {{ fill: #818b98; fill-opacity: .12 }}
 .rule {{ fill: none; stroke: {t['line']} }}
 .bar {{ fill: {t['accent']} }}
 .edge {{ fill: none; stroke: {t['accent']}; stroke-width: 2; stroke-linejoin: round }}
@@ -159,7 +160,7 @@ text {{ font: {15 if w == WIDE else 14}px ui-monospace, SFMono-Regular, Menlo, C
 @keyframes blink {{ 50% {{ opacity: .5 }} }}
 @media (prefers-reduced-motion: reduce) {{ .wire, .live {{ animation: none }} }}
 </style>
-<rect x="1" y="1" width="{w - 2}" height="{height - 2}" rx="12" fill="{t['bg']}" stroke="{t['line']}"/>
+<rect x="1" y="1" width="{w - 2}" height="{height - 2}" rx="12" fill="none" stroke="{t['line']}"/>
 {chr(10).join(body)}
 </svg>
 """

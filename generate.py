@@ -116,7 +116,7 @@ def fetch():
 
 
 def compact(n):
-    if n >= 999_950:
+    if n >= 999_500:
         return f"{n / 1e6:.1f}M"
     return f"{n / 1e3:.0f}k" if n >= 10_000 else f"{n:,}"
 
@@ -147,7 +147,6 @@ text {{ font: {15 if w == WIDE else 14}px ui-monospace, SFMono-Regular, Menlo, C
 .b {{ font-weight: 700 }}
 .mini {{ font-size: 11.5px; fill: {t['dim']} }}
 .mini-name {{ font-size: 12.5px; font-weight: 700 }}
-.mini-value {{ font-size: 12.5px; font-weight: 700 }}
 .tag {{ font-size: 12px; font-weight: 700; fill: {t['accent']} }}
 .box {{ fill: none; stroke: {t['accent']} }}
 .panel {{ fill: {t['panel']} }}
@@ -272,9 +271,9 @@ def compact_card(t, w, kicker, name, lines, metrics=(), mark="", tech=None, left
     y = 70 + 16 * reserved
     for i, (value, label) in enumerate(metrics):
         if w == COMPACT:
-            out += [text(12, y + 8 + 18 * i, label, "mini"), text(w - 12, y + 8 + 18 * i, value, "mini-value", "end")]
+            out += [text(12, y + 8 + 18 * i, label, "mini"), text(w - 12, y + 8 + 18 * i, value, "mini-name", "end")]
         else:
-            out += [text(12 + 92 * i, y + 10, value, "mini-value"), text(12 + 92 * i, y + 26, label, "mini")]
+            out += [text(12 + 92 * i, y + 10, value, "mini-name"), text(12 + 92 * i, y + 26, label, "mini")]
     title = f"{name}. {kicker}. {' '.join(lines)} " + ", ".join(f"{v} {l}" for v, l in metrics)
     return svg(w, y + ((56 if w == COMPACT else 38) if metrics else -4), title, out, t, left, right)
 
@@ -333,7 +332,7 @@ def cards(s, t):
     add("festo", "Automation", "Festo", ("Shares Digital Twins of its", "components in a BaSyx repository."))
     add("sick", "Sensors", "SICK", ("Controls its internal logistics", "with BaSyx in several factories."))
     add("zf", "Automotive", "ZF", ("Cut commissioning on a prototype line", "from about 14 days to 10 minutes."))
-    spec = [(value, label) for value, label in zip(s["spec"], ("merged PRs", "PRs reviewed", "open PRs"))]
+    spec = list(zip(s["spec"], ("merged PRs", "PRs reviewed", "open PRs")))
     for name, detail in (("Email", "Get in touch"), ("LinkedIn", "Professional profile"), ("ORCID", "List of publications"), ("ResearchGate", "Research profile")):
         is_left = len(result) % 6 == 0
         for size, w, gap in (("", CARD, 4), ("-medium", MEDIUM, 3), ("-compact", COMPACT, 3)):
@@ -410,7 +409,7 @@ def operational(s, t, w):
 
 
 if __name__ == "__main__":
-    assert [compact(n) for n in (55, 1057, 45_839, 999_960, 5_489_949)] == ["55", "1,057", "46k", "1.0M", "5.5M"]
+    assert [compact(n) for n in (55, 1057, 45_839, 999_500, 5_489_949)] == ["55", "1,057", "46k", "1.0M", "5.5M"]
     stats = fetch()
     os.makedirs("assets", exist_ok=True)
     for theme, colors in THEMES.items():

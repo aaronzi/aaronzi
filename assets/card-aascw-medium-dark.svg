@@ -10,7 +10,6 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 .b { font-weight: 700 }
 .mini { font-size: 11.5px; fill: #9198a1 }
 .mini-name { font-size: 12.5px; font-weight: 700 }
-.mini-value { font-size: 12.5px; font-weight: 700 }
 .tag { font-size: 12px; font-weight: 700; fill: #338ced }
 .box { fill: none; stroke: #338ced }
 .panel { fill: #151b23 }
@@ -30,10 +29,10 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 
 <text x="12" y="70" class="mini" text-anchor="start">Formalizes the AAS metamodel and</text>
 <text x="12" y="86" class="mini" text-anchor="start">generates matching SDKs from it.</text>
-<text x="12" y="128" class="mini-value" text-anchor="start">129</text>
+<text x="12" y="128" class="mini-name" text-anchor="start">129</text>
 <text x="12" y="144" class="mini" text-anchor="start">stars</text>
-<text x="104" y="128" class="mini-value" text-anchor="start">54</text>
+<text x="104" y="128" class="mini-name" text-anchor="start">54</text>
 <text x="104" y="144" class="mini" text-anchor="start">repositories</text>
-<text x="196" y="128" class="mini-value" text-anchor="start">6</text>
+<text x="196" y="128" class="mini-name" text-anchor="start">6</text>
 <text x="196" y="144" class="mini" text-anchor="start">SDK languages</text>
 </svg>

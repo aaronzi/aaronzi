@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 299 156" width="299" height="156" role="img" aria-label="BaSyx Go Components. Go. The standardized AAS servers, written in Go. 15 stars, 22 forks, 680k Docker pulls">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 299 156" width="299" height="156" role="img" aria-label="BaSyx Go Components. Go. The standardized AAS servers, written in Go. 15 stars, 22 forks, 681k Docker pulls">
 <style>
 text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
 .dim { fill: #59636e }
@@ -51,6 +51,6 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 <text x="12" y="144" class="mini" text-anchor="start">stars</text>
 <text x="104" y="128" class="mini-name" text-anchor="start">22</text>
 <text x="104" y="144" class="mini" text-anchor="start">forks</text>
-<text x="196" y="128" class="mini-name" text-anchor="start">680k</text>
+<text x="196" y="128" class="mini-name" text-anchor="start">681k</text>
 <text x="196" y="144" class="mini" text-anchor="start">Docker pulls</text>
 </svg>

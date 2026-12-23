@@ -4,7 +4,6 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 .dim { fill: #9198a1 }
 .small { font-size: 13px; fill: #9198a1 }
 .logo { fill: #f0f6fc }
-.faint { fill: #9198a1 }
 .name { font-size: 30px; font-weight: 700 }
 .big { font-size: 28px; font-weight: 700 }
 .mid { font-size: 20px; font-weight: 700 }

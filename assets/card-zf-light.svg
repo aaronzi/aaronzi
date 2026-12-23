@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 0 422 134" width="422" height="134" role="img" aria-label="ZF. Automotive. Cut commissioning on a prototype line from about 14 days to 10 minutes. ">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
+.dim { fill: #59636e }
+.small { font-size: 13px; fill: #59636e }
+.logo { fill: #1f2328 }
+.name { font-size: 30px; font-weight: 700 }
+.big { font-size: 28px; font-weight: 700 }
+.mid { font-size: 20px; font-weight: 700 }
+.b { font-weight: 700 }
+.mini { font-size: 11.5px; fill: #59636e }
+.mini-name { font-size: 12.5px; font-weight: 700 }
+.mini-value { font-size: 12.5px; font-weight: 700 }
+.tag { font-size: 12px; font-weight: 700; fill: #257de0 }
+.box { fill: none; stroke: #257de0 }
+.panel { fill: #f6f8fa }
+.rule { fill: none; stroke: #d0d7de }
+.bar { fill: #257de0 }
+.edge { fill: none; stroke: #257de0; stroke-width: 2; stroke-linejoin: round }
+.wire { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite }
+.live { fill: #008a17; animation: blink 2.4s ease-in-out infinite }
+@keyframes flow { to { stroke-dashoffset: -18 } }
+@keyframes blink { 50% { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
+</style>
+<rect x="1" y="1" width="416" height="132" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<circle class="bar" cx="24" cy="27" r="4"/>
+<text x="36" y="32" class="small" text-anchor="start">Automotive</text>
+<text x="20" y="64" class="mid" text-anchor="start">ZF</text>
+
+<text x="20" y="90" class="dim" text-anchor="start">Cut commissioning on a prototype line</text>
+<text x="20" y="110" class="dim" text-anchor="start">from about 14 days to 10 minutes.</text>
+</svg>

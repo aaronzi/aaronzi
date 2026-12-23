@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 64" width="422" height="64" role="img" aria-label="ORCID: List of publications">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f0f6fc }
+.dim { fill: #9198a1 }
+.small { font-size: 13px; fill: #9198a1 }
+.logo { fill: #f0f6fc }
+.name { font-size: 30px; font-weight: 700 }
+.big { font-size: 28px; font-weight: 700 }
+.mid { font-size: 20px; font-weight: 700 }
+.b { font-weight: 700 }
+.mini { font-size: 11.5px; fill: #9198a1 }
+.mini-name { font-size: 12.5px; font-weight: 700 }
+.mini-value { font-size: 12.5px; font-weight: 700 }
+.tag { font-size: 12px; font-weight: 700; fill: #338ced }
+.box { fill: none; stroke: #338ced }
+.panel { fill: #151b23 }
+.rule { fill: none; stroke: #3d444d }
+.bar { fill: #338ced }
+.edge { fill: none; stroke: #338ced; stroke-width: 2; stroke-linejoin: round }
+.wire { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite }
+.live { fill: #0aac23; animation: blink 2.4s ease-in-out infinite }
+@keyframes flow { to { stroke-dashoffset: -18 } }
+@keyframes blink { 50% { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
+</style>
+<rect x="1" y="1" width="416" height="62" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<path class="bar" transform="translate(20 18.0) scale(1.167)" d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/>
+<text x="64" y="29" class="b" text-anchor="start">ORCID</text>
+<text x="64" y="47" class="small" text-anchor="start">List of publications</text>
+</svg>

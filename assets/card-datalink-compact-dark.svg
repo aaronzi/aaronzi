@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 0 199 190" width="199" height="190" role="img" aria-label="BaSyx DataLink. Go. Connects real devices to their twins over industrial protocols. 1 stars, 1 forks, 787 Docker pulls">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f0f6fc }
+.dim { fill: #9198a1 }
+.small { font-size: 13px; fill: #9198a1 }
+.logo { fill: #f0f6fc }
+.name { font-size: 30px; font-weight: 700 }
+.big { font-size: 28px; font-weight: 700 }
+.mid { font-size: 20px; font-weight: 700 }
+.b { font-weight: 700 }
+.mini { font-size: 11.5px; fill: #9198a1 }
+.mini-name { font-size: 12.5px; font-weight: 700 }
+.mini-value { font-size: 12.5px; font-weight: 700 }
+.tag { font-size: 12px; font-weight: 700; fill: #338ced }
+.box { fill: none; stroke: #338ced }
+.panel { fill: #151b23 }
+.rule { fill: none; stroke: #3d444d }
+.bar { fill: #338ced }
+.edge { fill: none; stroke: #338ced; stroke-width: 2; stroke-linejoin: round }
+.wire { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite }
+.live { fill: #0aac23; animation: blink 2.4s ease-in-out infinite }
+@keyframes flow { to { stroke-dashoffset: -18 } }
+@keyframes blink { 50% { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
+</style>
+<rect x="1" y="1" width="194" height="188" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<path class="logo" transform="translate(12 13) scale(0.542)" d="M1.811 10.231c-.047 0-.058-.023-.035-.059l.246-.315c.023-.035.081-.058.128-.058h4.172c.046 0 .058.035.035.07l-.199.303c-.023.036-.082.07-.117.07zM.047 11.306c-.047 0-.059-.023-.035-.058l.245-.316c.023-.035.082-.058.129-.058h5.328c.047 0 .07.035.058.07l-.093.28c-.012.047-.058.07-.105.07zm2.828 1.075c-.047 0-.059-.035-.035-.07l.163-.292c.023-.035.07-.07.117-.07h2.337c.047 0 .07.035.07.082l-.023.28c0 .047-.047.082-.082.082zm12.129-2.36c-.736.187-1.239.327-1.963.514-.176.046-.187.058-.34-.117-.174-.199-.303-.327-.548-.444-.737-.362-1.45-.257-2.115.175-.795.514-1.204 1.274-1.192 2.22.011.935.654 1.706 1.577 1.835.795.105 1.46-.175 1.987-.77.105-.13.198-.27.315-.434H10.47c-.245 0-.304-.152-.222-.35.152-.362.432-.97.596-1.274a.315.315 0 01.292-.187h4.253c-.023.316-.023.631-.07.947a4.983 4.983 0 01-.958 2.29c-.841 1.11-1.94 1.8-3.33 1.986-1.145.152-2.209-.07-3.143-.77-.865-.655-1.356-1.52-1.484-2.595-.152-1.274.222-2.419.993-3.424.83-1.086 1.928-1.776 3.272-2.02 1.098-.2 2.15-.07 3.096.571.62.41 1.063.97 1.356 1.648.07.105.023.164-.117.2m3.868 6.461c-1.064-.024-2.034-.328-2.852-1.029a3.665 3.665 0 01-1.262-2.255c-.21-1.32.152-2.489.947-3.529.853-1.122 1.881-1.706 3.272-1.95 1.192-.21 2.314-.095 3.33.595.923.63 1.496 1.484 1.648 2.605.198 1.578-.257 2.863-1.344 3.962-.771.783-1.718 1.273-2.805 1.495-.315.06-.63.07-.934.106zm2.78-4.72c-.011-.153-.011-.27-.034-.387-.21-1.157-1.274-1.81-2.384-1.554-1.087.245-1.788.935-2.045 2.033-.21.912.234 1.835 1.075 2.21.643.28 1.285.244 1.905-.07.923-.48 1.425-1.228 1.484-2.233z"/>
+<text x="30" y="24" class="mini" text-anchor="start">Go</text>
+<text x="12" y="50" class="mini-name" text-anchor="start">BaSyx DataLink</text>
+<svg x="160" y="10" width="24" height="24" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="gray-layer" gradientUnits="userSpaceOnUse" x1="299.5347" y1="533.1815" x2="704.0945" y2="937.7413">
+      <stop offset="0" stop-color="#929497" stop-opacity="0"/>
+      <stop offset="1" stop-color="#929497"/>
+    </linearGradient>
+    <linearGradient id="cyan-layer" gradientUnits="userSpaceOnUse" x1="7103.2393" y1="298.7205" x2="6698.6792" y2="703.2803" gradientTransform="matrix(-1 0 0 1 7402.7739 0)">
+      <stop offset="0" stop-color="#00ADEE" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00ADEE"/>
+    </linearGradient>
+    <linearGradient id="orange-layer" gradientUnits="userSpaceOnUse" x1="7103.2393" y1="64.2594" x2="6698.6792" y2="468.8192" gradientTransform="matrix(-1 0 0 1 7402.7739 0)">
+      <stop offset="0" stop-color="#F69222" stop-opacity="0"/>
+      <stop offset="1" stop-color="#F69222"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#gray-layer)" d="M547.25,485.48l311.33,203.89c33.22,21.76,33.22,70.44,0,92.2L547.25,985.45c-27.6,18.07-63.28,18.07-90.87,0L145.04,781.56c-33.22-21.76-33.22-70.44,0-92.2l311.33-203.89C483.97,467.4,519.66,467.4,547.25,485.48z"/>
+  <path fill="url(#cyan-layer)" d="M547.25,251.01L858.59,454.9c33.22,21.76,33.22,70.44,0,92.2L547.25,750.99c-27.6,18.07-63.28,18.07-90.87,0L145.04,547.1c-33.22-21.76-33.22-70.44,0-92.2l311.33-203.89C483.97,232.94,519.66,232.94,547.25,251.01z"/>
+  <path fill="url(#orange-layer)" d="M547.25,16.55l311.33,203.89c33.22,21.76,33.22,70.44,0,92.2L547.25,516.52c-27.6,18.07-63.28,18.07-90.87,0L145.04,312.64c-33.22-21.76-33.22-70.44,0-92.2L456.38,16.55C483.97-1.52,519.66-1.52,547.25,16.55z"/>
+</svg>
+<text x="12" y="70" class="mini" text-anchor="start">Connects real devices to</text>
+<text x="12" y="86" class="mini" text-anchor="start">their twins over</text>
+<text x="12" y="102" class="mini" text-anchor="start">industrial protocols.</text>
+<text x="12" y="142" class="mini" text-anchor="start">stars</text>
+<text x="184" y="142" class="mini-value" text-anchor="end">1</text>
+<text x="12" y="160" class="mini" text-anchor="start">forks</text>
+<text x="184" y="160" class="mini-value" text-anchor="end">1</text>
+<text x="12" y="178" class="mini" text-anchor="start">Docker pulls</text>
+<text x="184" y="178" class="mini-value" text-anchor="end">787</text>
+</svg>

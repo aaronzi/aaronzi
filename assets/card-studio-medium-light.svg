@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 299 156" width="299" height="156" role="img" aria-label="BaSyx Studio. Nuxt. Browse, edit and extend Digital Twins, in the browser or on the desktop. 6 stars, 8 forks, 65k Docker pulls">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
+.dim { fill: #59636e }
+.small { font-size: 13px; fill: #59636e }
+.logo { fill: #1f2328 }
+.name { font-size: 30px; font-weight: 700 }
+.big { font-size: 28px; font-weight: 700 }
+.mid { font-size: 20px; font-weight: 700 }
+.b { font-weight: 700 }
+.mini { font-size: 11.5px; fill: #59636e }
+.mini-name { font-size: 12.5px; font-weight: 700 }
+.mini-value { font-size: 12.5px; font-weight: 700 }
+.tag { font-size: 12px; font-weight: 700; fill: #257de0 }
+.box { fill: none; stroke: #257de0 }
+.panel { fill: #f6f8fa }
+.rule { fill: none; stroke: #d0d7de }
+.bar { fill: #257de0 }
+.edge { fill: none; stroke: #257de0; stroke-width: 2; stroke-linejoin: round }
+.wire { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite }
+.live { fill: #008a17; animation: blink 2.4s ease-in-out infinite }
+@keyframes flow { to { stroke-dashoffset: -18 } }
+@keyframes blink { 50% { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
+</style>
+<rect x="1" y="1" width="294" height="154" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<path class="logo" transform="translate(12 13) scale(0.542)" d="M13.4642 19.8295h8.9218c.2834 0 .5618-.0723.8072-.2098a1.5899 1.5899 0 0 0 .5908-.5732 1.5293 1.5293 0 0 0 .216-.783 1.529 1.529 0 0 0-.2167-.7828L17.7916 7.4142a1.5904 1.5904 0 0 0-.5907-.573 1.6524 1.6524 0 0 0-.807-.2099c-.2833 0-.5616.0724-.807.2098a1.5904 1.5904 0 0 0-.5907.5731L13.4642 9.99l-2.9954-5.0366a1.5913 1.5913 0 0 0-.591-.573 1.6533 1.6533 0 0 0-.8071-.2098c-.2834 0-.5617.0723-.8072.2097a1.5913 1.5913 0 0 0-.591.573L.2168 17.4808A1.5292 1.5292 0 0 0 0 18.2635c-.0001.2749.0744.545.216.783a1.59 1.59 0 0 0 .5908.5732c.2454.1375.5238.2098.8072.2098h5.6003c2.219 0 3.8554-.9454 4.9813-2.7899l2.7337-4.5922L16.3935 9.99l4.3944 7.382h-5.8586ZM7.123 17.3694l-3.9083-.0009 5.8586-9.8421 2.9232 4.921-1.9572 3.2892c-.7478 1.1967-1.5972 1.6328-2.9163 1.6328z"/>
+<text x="30" y="24" class="mini" text-anchor="start">Nuxt</text>
+<text x="12" y="50" class="mini-name" text-anchor="start">BaSyx Studio</text>
+<svg x="260" y="10" width="24" height="24" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="gray-layer" gradientUnits="userSpaceOnUse" x1="299.5347" y1="533.1815" x2="704.0945" y2="937.7413">
+      <stop offset="0" stop-color="#929497" stop-opacity="0"/>
+      <stop offset="1" stop-color="#929497"/>
+    </linearGradient>
+    <linearGradient id="cyan-layer" gradientUnits="userSpaceOnUse" x1="7103.2393" y1="298.7205" x2="6698.6792" y2="703.2803" gradientTransform="matrix(-1 0 0 1 7402.7739 0)">
+      <stop offset="0" stop-color="#00ADEE" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00ADEE"/>
+    </linearGradient>
+    <linearGradient id="orange-layer" gradientUnits="userSpaceOnUse" x1="7103.2393" y1="64.2594" x2="6698.6792" y2="468.8192" gradientTransform="matrix(-1 0 0 1 7402.7739 0)">
+      <stop offset="0" stop-color="#F69222" stop-opacity="0"/>
+      <stop offset="1" stop-color="#F69222"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#gray-layer)" d="M547.25,485.48l311.33,203.89c33.22,21.76,33.22,70.44,0,92.2L547.25,985.45c-27.6,18.07-63.28,18.07-90.87,0L145.04,781.56c-33.22-21.76-33.22-70.44,0-92.2l311.33-203.89C483.97,467.4,519.66,467.4,547.25,485.48z"/>
+  <path fill="url(#cyan-layer)" d="M547.25,251.01L858.59,454.9c33.22,21.76,33.22,70.44,0,92.2L547.25,750.99c-27.6,18.07-63.28,18.07-90.87,0L145.04,547.1c-33.22-21.76-33.22-70.44,0-92.2l311.33-203.89C483.97,232.94,519.66,232.94,547.25,251.01z"/>
+  <path fill="url(#orange-layer)" d="M547.25,16.55l311.33,203.89c33.22,21.76,33.22,70.44,0,92.2L547.25,516.52c-27.6,18.07-63.28,18.07-90.87,0L145.04,312.64c-33.22-21.76-33.22-70.44,0-92.2L456.38,16.55C483.97-1.52,519.66-1.52,547.25,16.55z"/>
+</svg>
+<text x="12" y="70" class="mini" text-anchor="start">Browse, edit and extend Digital Twins,</text>
+<text x="12" y="86" class="mini" text-anchor="start">in the browser or on the desktop.</text>
+<text x="12" y="128" class="mini-value" text-anchor="start">6</text>
+<text x="12" y="144" class="mini" text-anchor="start">stars</text>
+<text x="104" y="128" class="mini-value" text-anchor="start">8</text>
+<text x="104" y="144" class="mini" text-anchor="start">forks</text>
+<text x="196" y="128" class="mini-value" text-anchor="start">65k</text>
+<text x="196" y="144" class="mini" text-anchor="start">Docker pulls</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.0 0 130.0 136" width="130.0" height="136" role="img" aria-label="SICK. Sensors. Controls its internal logistics with BaSyx in several factories.">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
+.dim { fill: #59636e }
+.small { font-size: 13px; fill: #59636e }
+.logo { fill: #1f2328 }
+.name { font-size: 30px; font-weight: 700 }
+.big { font-size: 28px; font-weight: 700 }
+.mid { font-size: 20px; font-weight: 700 }
+.user { font-size: 17px; font-weight: 700 }
+.b { font-weight: 700 }
+.number { font-weight: 700; fill: #1f2328 }
+.mini { font-size: 11.5px; fill: #59636e }
+.mini-name { font-size: 12.5px; font-weight: 700 }
+.tag { font-size: 12px; font-weight: 700; fill: #257de0 }
+.box { fill: none; stroke: #257de0 }
+.panel { fill: #818b98; fill-opacity: .12 }
+.rule { fill: none; stroke: #d0d7de }
+.bar { fill: #257de0 }
+.edge { fill: none; stroke: #257de0; stroke-width: 2; stroke-linejoin: round }
+.wire { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite }
+.live { fill: #008a17; animation: blink 2.4s ease-in-out infinite }
+@keyframes flow { to { stroke-dashoffset: -18 } }
+@keyframes blink { 50% { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
+</style>
+<rect x="1" y="1" width="124" height="134" rx="12" fill="none" stroke="#d0d7de"/>
+<text x="9" y="24" class="mini-name" text-anchor="start">SICK</text>
+<text x="9" y="43" class="mini" text-anchor="start">Controls its</text>
+<text x="9" y="59" class="mini" text-anchor="start">internal</text>
+<text x="9" y="75" class="mini" text-anchor="start">logistics with</text>
+<text x="9" y="91" class="mini" text-anchor="start">BaSyx in several</text>
+<text x="9" y="107" class="mini" text-anchor="start">factories.</text>
+</svg>

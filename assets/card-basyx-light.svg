@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 190" width="422" height="190" role="img" aria-label="Eclipse BaSyx. Project lead, committer. Servers, SDKs and user interfaces for running Digital Twins based on the AAS. 460 stars, 32 repositories, 5.5M Docker pulls">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
+.dim { fill: #59636e }
+.small { font-size: 13px; fill: #59636e }
+.logo { fill: #1f2328 }
+.name { font-size: 30px; font-weight: 700 }
+.big { font-size: 28px; font-weight: 700 }
+.mid { font-size: 20px; font-weight: 700 }
+.user { font-size: 17px; font-weight: 700 }
+.b { font-weight: 700 }
+.number { font-weight: 700; fill: #1f2328 }
+.mini { font-size: 11.5px; fill: #59636e }
+.mini-name { font-size: 12.5px; font-weight: 700 }
+.tag { font-size: 12px; font-weight: 700; fill: #257de0 }
+.box { fill: none; stroke: #257de0 }
+.panel { fill: #818b98; fill-opacity: .12 }
+.rule { fill: none; stroke: #d0d7de }
+.bar { fill: #257de0 }
+.edge { fill: none; stroke: #257de0; stroke-width: 2; stroke-linejoin: round }
+.wire { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite }
+.live { fill: #008a17; animation: blink 2.4s ease-in-out infinite }
+@keyframes flow { to { stroke-dashoffset: -18 } }
+@keyframes blink { 50% { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
+</style>
+<rect x="1" y="1" width="416" height="188" rx="12" fill="none" stroke="#d0d7de"/>
+<circle class="live" cx="24" cy="27" r="4"/>
+<text x="36" y="32" class="small" text-anchor="start">Project lead, committer</text>
+<text x="20" y="64" class="mid" text-anchor="start">Eclipse BaSyx</text>
+<svg x="350" y="18" width="48" height="48" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="gray-layer" gradientUnits="userSpaceOnUse" x1="299.5347" y1="533.1815" x2="704.0945" y2="937.7413">
+      <stop offset="0" stop-color="#929497" stop-opacity="0"/>
+      <stop offset="1" stop-color="#929497"/>
+    </linearGradient>
+    <linearGradient id="cyan-layer" gradientUnits="userSpaceOnUse" x1="7103.2393" y1="298.7205" x2="6698.6792" y2="703.2803" gradientTransform="matrix(-1 0 0 1 7402.7739 0)">
+      <stop offset="0" stop-color="#00ADEE" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00ADEE"/>
+    </linearGradient>
+    <linearGradient id="orange-layer" gradientUnits="userSpaceOnUse" x1="7103.2393" y1="64.2594" x2="6698.6792" y2="468.8192" gradientTransform="matrix(-1 0 0 1 7402.7739 0)">
+      <stop offset="0" stop-color="#F69222" stop-opacity="0"/>
+      <stop offset="1" stop-color="#F69222"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#gray-layer)" d="M547.25,485.48l311.33,203.89c33.22,21.76,33.22,70.44,0,92.2L547.25,985.45c-27.6,18.07-63.28,18.07-90.87,0L145.04,781.56c-33.22-21.76-33.22-70.44,0-92.2l311.33-203.89C483.97,467.4,519.66,467.4,547.25,485.48z"/>
+  <path fill="url(#cyan-layer)" d="M547.25,251.01L858.59,454.9c33.22,21.76,33.22,70.44,0,92.2L547.25,750.99c-27.6,18.07-63.28,18.07-90.87,0L145.04,547.1c-33.22-21.76-33.22-70.44,0-92.2l311.33-203.89C483.97,232.94,519.66,232.94,547.25,251.01z"/>
+  <path fill="url(#orange-layer)" d="M547.25,16.55l311.33,203.89c33.22,21.76,33.22,70.44,0,92.2L547.25,516.52c-27.6,18.07-63.28,18.07-90.87,0L145.04,312.64c-33.22-21.76-33.22-70.44,0-92.2L456.38,16.55C483.97-1.52,519.66-1.52,547.25,16.55z"/>
+</svg>
+<text x="20" y="90" class="dim" text-anchor="start">Servers, SDKs and user interfaces for</text>
+<text x="20" y="110" class="dim" text-anchor="start">running Digital Twins based on the AAS.</text>
+<text x="20" y="152" class="mid" text-anchor="start">460</text>
+<text x="20" y="172" class="small" text-anchor="start">stars</text>
+<text x="150" y="152" class="mid" text-anchor="start">32</text>
+<text x="150" y="172" class="small" text-anchor="start">repositories</text>
+<text x="280" y="152" class="mid" text-anchor="start">5.5M</text>
+<text x="280" y="172" class="small" text-anchor="start">Docker pulls</text>
+</svg>

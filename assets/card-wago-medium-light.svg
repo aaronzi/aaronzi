@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.0 0 200.0 109" width="200.0" height="109" role="img" aria-label="WAGO. Electrical connections. Shows the Digital Twins of its products in the BaSyx web UI.">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
+.dim { fill: #59636e }
+.small { font-size: 13px; fill: #59636e }
+.logo { fill: #1f2328 }
+.name { font-size: 30px; font-weight: 700 }
+.big { font-size: 28px; font-weight: 700 }
+.mid { font-size: 20px; font-weight: 700 }
+.user { font-size: 17px; font-weight: 700 }
+.b { font-weight: 700 }
+.number { font-weight: 700; fill: #1f2328 }
+.mini { font-size: 11.5px; fill: #59636e }
+.mini-name { font-size: 12.5px; font-weight: 700 }
+.tag { font-size: 12px; font-weight: 700; fill: #257de0 }
+.box { fill: none; stroke: #257de0 }
+.panel { fill: #818b98; fill-opacity: .12 }
+.rule { fill: none; stroke: #d0d7de }
+.bar { fill: #257de0 }
+.edge { fill: none; stroke: #257de0; stroke-width: 2; stroke-linejoin: round }
+.wire { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite }
+.live { fill: #008a17; animation: blink 2.4s ease-in-out infinite }
+@keyframes flow { to { stroke-dashoffset: -18 } }
+@keyframes blink { 50% { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
+</style>
+<rect x="1" y="1" width="194" height="107" rx="12" fill="none" stroke="#d0d7de"/>
+<circle class="bar" cx="16" cy="19" r="3.5"/>
+<text x="26" y="23" class="mini" text-anchor="start">Electrical connections</text>
+<text x="12" y="45" class="mini-name" text-anchor="start">WAGO</text>
+<text x="12" y="64" class="mini" text-anchor="start">Shows the Digital Twins</text>
+<text x="12" y="80" class="mini" text-anchor="start">of its products in the</text>
+<text x="12" y="96" class="mini" text-anchor="start">BaSyx web UI.</text>
+</svg>

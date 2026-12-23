@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 132" width="422" height="132" role="img" aria-label="BaSyx TypeScript SDK. TypeScript. Build your own AAS applications in TypeScript. 8 stars, 7 forks, 46k npm/yr">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
+.dim { fill: #59636e }
+.small { font-size: 13px; fill: #59636e }
+.logo { fill: #1f2328 }
+.name { font-size: 30px; font-weight: 700 }
+.big { font-size: 28px; font-weight: 700 }
+.mid { font-size: 20px; font-weight: 700 }
+.user { font-size: 17px; font-weight: 700 }
+.b { font-weight: 700 }
+.number { font-weight: 700; fill: #1f2328 }
+.mini { font-size: 11.5px; fill: #59636e }
+.mini-name { font-size: 12.5px; font-weight: 700 }
+.tag { font-size: 12px; font-weight: 700; fill: #257de0 }
+.box { fill: none; stroke: #257de0 }
+.panel { fill: #818b98; fill-opacity: .12 }
+.rule { fill: none; stroke: #d0d7de }
+.bar { fill: #257de0 }
+.edge { fill: none; stroke: #257de0; stroke-width: 2; stroke-linejoin: round }
+.wire { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite }
+.live { fill: #008a17; animation: blink 2.4s ease-in-out infinite }
+@keyframes flow { to { stroke-dashoffset: -18 } }
+@keyframes blink { 50% { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
+</style>
+<rect x="1" y="1" width="416" height="130" rx="12" fill="none" stroke="#d0d7de"/>
+<text x="20" y="38" class="mid" text-anchor="start">BaSyx TypeScript SDK</text>
+<svg x="362" y="16" width="36" height="36" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="gray-layer" gradientUnits="userSpaceOnUse" x1="299.5347" y1="533.1815" x2="704.0945" y2="937.7413">
+      <stop offset="0" stop-color="#929497" stop-opacity="0"/>
+      <stop offset="1" stop-color="#929497"/>
+    </linearGradient>
+    <linearGradient id="cyan-layer" gradientUnits="userSpaceOnUse" x1="7103.2393" y1="298.7205" x2="6698.6792" y2="703.2803" gradientTransform="matrix(-1 0 0 1 7402.7739 0)">
+      <stop offset="0" stop-color="#00ADEE" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00ADEE"/>
+    </linearGradient>
+    <linearGradient id="orange-layer" gradientUnits="userSpaceOnUse" x1="7103.2393" y1="64.2594" x2="6698.6792" y2="468.8192" gradientTransform="matrix(-1 0 0 1 7402.7739 0)">
+      <stop offset="0" stop-color="#F69222" stop-opacity="0"/>
+      <stop offset="1" stop-color="#F69222"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#gray-layer)" d="M547.25,485.48l311.33,203.89c33.22,21.76,33.22,70.44,0,92.2L547.25,985.45c-27.6,18.07-63.28,18.07-90.87,0L145.04,781.56c-33.22-21.76-33.22-70.44,0-92.2l311.33-203.89C483.97,467.4,519.66,467.4,547.25,485.48z"/>
+  <path fill="url(#cyan-layer)" d="M547.25,251.01L858.59,454.9c33.22,21.76,33.22,70.44,0,92.2L547.25,750.99c-27.6,18.07-63.28,18.07-90.87,0L145.04,547.1c-33.22-21.76-33.22-70.44,0-92.2l311.33-203.89C483.97,232.94,519.66,232.94,547.25,251.01z"/>
+  <path fill="url(#orange-layer)" d="M547.25,16.55l311.33,203.89c33.22,21.76,33.22,70.44,0,92.2L547.25,516.52c-27.6,18.07-63.28,18.07-90.87,0L145.04,312.64c-33.22-21.76-33.22-70.44,0-92.2L456.38,16.55C483.97-1.52,519.66-1.52,547.25,16.55z"/>
+</svg>
+<text x="20" y="64" class="dim" text-anchor="start">Build your own AAS applications</text>
+<text x="20" y="84" class="dim" text-anchor="start">in TypeScript.</text>
+<path class="dim" transform="translate(20 101) scale(0.667)" d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/>
+<text x="41" y="114" class="small" text-anchor="start">TypeScript</text>
+<path class="bar" transform="translate(137.3 101) scale(0.667)" d="M12 .25a.75.75 0 0 1 .673.418l3.058 6.197 6.839.994a.75.75 0 0 1 .415 1.279l-4.948 4.823 1.168 6.811a.751.751 0 0 1-1.088.791L12 18.347l-6.117 3.216a.75.75 0 0 1-1.088-.79l1.168-6.812-4.948-4.823a.75.75 0 0 1 .416-1.28l6.838-.993L11.328.668A.75.75 0 0 1 12 .25Zm0 2.445L9.44 7.882a.75.75 0 0 1-.565.41l-5.725.832 4.143 4.038a.748.748 0 0 1 .215.664l-.978 5.702 5.121-2.692a.75.75 0 0 1 .698 0l5.12 2.692-.977-5.702a.748.748 0 0 1 .215-.664l4.143-4.038-5.725-.831a.75.75 0 0 1-.565-.41L12 2.694Z"/>
+<text x="158.3" y="114" class="small" text-anchor="start"><tspan class="number">8</tspan></text>
+<path class="bar" transform="translate(184.1 101) scale(0.667)" d="M8.75 19.25a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0ZM15 4.75a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0Zm-12.5 0a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0ZM5.75 6.5a1.75 1.75 0 1 0-.001-3.501A1.75 1.75 0 0 0 5.75 6.5ZM12 21a1.75 1.75 0 1 0-.001-3.501A1.75 1.75 0 0 0 12 21Zm6.25-14.5a1.75 1.75 0 1 0-.001-3.501A1.75 1.75 0 0 0 18.25 6.5Z M6.5 7.75v1A2.25 2.25 0 0 0 8.75 11h6.5a2.25 2.25 0 0 0 2.25-2.25v-1H19v1a3.75 3.75 0 0 1-3.75 3.75h-6.5A3.75 3.75 0 0 1 5 8.75v-1Z M11.25 16.25v-5h1.5v5h-1.5Z"/>
+<text x="205.1" y="114" class="small" text-anchor="start"><tspan class="number">7</tspan></text>
+<path class="bar" transform="translate(231.0 101) scale(0.667)" d="M4.75 17.25a.75.75 0 0 1 .75.75v2.25c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V18a.75.75 0 0 1 1.5 0v2.25A1.75 1.75 0 0 1 18.25 22H5.75A1.75 1.75 0 0 1 4 20.25V18a.75.75 0 0 1 .75-.75Z M5.22 9.97a.749.749 0 0 1 1.06 0l4.97 4.969V2.75a.75.75 0 0 1 1.5 0v12.189l4.97-4.969a.749.749 0 1 1 1.06 1.06l-6.25 6.25a.749.749 0 0 1-1.06 0l-6.25-6.25a.749.749 0 0 1 0-1.06Z"/>
+<text x="252.0" y="114" class="small" text-anchor="start"><tspan class="number">46k</tspan> npm/yr</text>
+</svg>

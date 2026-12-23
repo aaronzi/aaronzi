@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 766" width="400" height="766" role="img" aria-label="5.5M Docker pulls of BaSyx; 46k npm downloads past year; 1,057 merged PRs in total; 684 reviewed PRs in total; 3,430 contributions past year; 17 papers published. Merged pull requests per year: 2022: 16, 2023: 18, 2024: 85, 2025: 162, 2026: 775. By project: BaSyx: 862, AAS Core: 125, AAS specs: 44, Other: 26. Busiest week: 341 contributions.">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
+.dim { fill: #59636e }
+.small { font-size: 13px; fill: #59636e }
+.logo { fill: #1f2328 }
+.name { font-size: 30px; font-weight: 700 }
+.big { font-size: 28px; font-weight: 700 }
+.mid { font-size: 20px; font-weight: 700 }
+.user { font-size: 17px; font-weight: 700 }
+.b { font-weight: 700 }
+.number { font-weight: 700; fill: #1f2328 }
+.mini { font-size: 11.5px; fill: #59636e }
+.mini-name { font-size: 12.5px; font-weight: 700 }
+.tag { font-size: 12px; font-weight: 700; fill: #257de0 }
+.box { fill: none; stroke: #257de0 }
+.panel { fill: #818b98; fill-opacity: .12 }
+.rule { fill: none; stroke: #d0d7de }
+.bar { fill: #257de0 }
+.edge { fill: none; stroke: #257de0; stroke-width: 2; stroke-linejoin: round }
+.wire { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite }
+.live { fill: #008a17; animation: blink 2.4s ease-in-out infinite }
+@keyframes flow { to { stroke-dashoffset: -18 } }
+@keyframes blink { 50% { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
+</style>
+<rect x="1" y="1" width="398" height="764" rx="12" fill="none" stroke="#d0d7de"/>
+<rect x="20" y="28" width="40" height="20" rx="4" class="box"/><text x="40" y="42" class="tag" text-anchor="middle">SM</text>
+<text x="72" y="42" class="b" text-anchor="start">OperationalData</text>
+<circle class="live" cx="266" cy="37" r="4"/>
+<text x="380" y="42" class="small" text-anchor="end">updated daily</text>
+<rect x="20" y="64" width="114" height="84" rx="8" class="panel"/>
+<text x="32" y="100" class="big" text-anchor="start">5.5M</text>
+<text x="32" y="120" class="mini" text-anchor="start">Docker pulls</text>
+<text x="32" y="136" class="mini" text-anchor="start">of BaSyx</text>
+<rect x="142" y="64" width="114" height="84" rx="8" class="panel"/>
+<text x="154" y="100" class="big" text-anchor="start">46k</text>
+<text x="154" y="120" class="mini" text-anchor="start">npm downloads</text>
+<text x="154" y="136" class="mini" text-anchor="start">past year</text>
+<rect x="264" y="64" width="114" height="84" rx="8" class="panel"/>
+<text x="276" y="100" class="big" text-anchor="start">1,057</text>
+<text x="276" y="120" class="mini" text-anchor="start">merged PRs</text>
+<text x="276" y="136" class="mini" text-anchor="start">in total</text>
+<rect x="20" y="156" width="114" height="84" rx="8" class="panel"/>
+<text x="32" y="192" class="big" text-anchor="start">684</text>
+<text x="32" y="212" class="mini" text-anchor="start">reviewed PRs</text>
+<text x="32" y="228" class="mini" text-anchor="start">in total</text>
+<rect x="142" y="156" width="114" height="84" rx="8" class="panel"/>
+<text x="154" y="192" class="big" text-anchor="start">3,430</text>
+<text x="154" y="212" class="mini" text-anchor="start">contributions</text>
+<text x="154" y="228" class="mini" text-anchor="start">past year</text>
+<rect x="264" y="156" width="114" height="84" rx="8" class="panel"/>
+<text x="276" y="192" class="big" text-anchor="start">17</text>
+<text x="276" y="212" class="mini" text-anchor="start">papers</text>
+<text x="276" y="228" class="mini" text-anchor="start">published</text>
+<text x="20" y="280" class="b" text-anchor="start">Merged PRs per year</text>
+<text x="20" y="312" class="dim" text-anchor="start">2022</text>
+<path d="M70 298h2q4 0 4 4v10q0 4 -4 4h-2z" class="bar"/>
+<text x="86" y="312" class="" text-anchor="start">16</text>
+<text x="20" y="340" class="dim" text-anchor="start">2023</text>
+<path d="M70 326h2q4 0 4 4v10q0 4 -4 4h-2z" class="bar"/>
+<text x="86" y="340" class="" text-anchor="start">18</text>
+<text x="20" y="368" class="dim" text-anchor="start">2024</text>
+<path d="M70 354h19q4 0 4 4v10q0 4 -4 4h-19z" class="bar"/>
+<text x="103" y="368" class="" text-anchor="start">85</text>
+<text x="20" y="396" class="dim" text-anchor="start">2025</text>
+<path d="M70 382h40q4 0 4 4v10q0 4 -4 4h-40z" class="bar"/>
+<text x="124" y="396" class="" text-anchor="start">162</text>
+<text x="20" y="424" class="dim" text-anchor="start">2026</text>
+<path d="M70 410h206q4 0 4 4v10q0 4 -4 4h-206z" class="bar"/>
+<text x="290" y="424" class="" text-anchor="start">775 so far</text>
+<text x="20" y="470" class="b" text-anchor="start">Merged PRs by project</text>
+<text x="20" y="502" class="dim" text-anchor="start">BaSyx</text>
+<path d="M110 488h166q4 0 4 4v10q0 4 -4 4h-166z" class="bar"/>
+<text x="290" y="502" class="" text-anchor="start">862</text>
+<text x="20" y="530" class="dim" text-anchor="start">AAS Core</text>
+<path d="M110 516h21q4 0 4 4v10q0 4 -4 4h-21z" class="bar"/>
+<text x="145" y="530" class="" text-anchor="start">125</text>
+<text x="20" y="558" class="dim" text-anchor="start">AAS specs</text>
+<path d="M110 544h5q4 0 4 4v10q0 4 -4 4h-5z" class="bar"/>
+<text x="129" y="558" class="" text-anchor="start">44</text>
+<text x="20" y="586" class="dim" text-anchor="start">Other</text>
+<path d="M110 572h2q4 0 4 4v10q0 4 -4 4h-2z" class="bar"/>
+<text x="126" y="586" class="" text-anchor="start">26</text>
+<text x="20" y="632" class="b" text-anchor="start">Contributions per week</text>
+<path class="bar" opacity=".15" d="M20 724L20.0 723.5L27.1 723.7L34.1 718.4L41.2 720.9L48.2 721.7L55.3 719.1L62.4 720.1L69.4 716.1L76.5 719.7L83.5 720.2L90.6 720.6L97.6 717.3L104.7 722.9L111.8 723.7L118.8 718.4L125.9 718.9L132.9 717.6L140.0 718.1L147.1 720.4L154.1 718.7L161.2 716.6L168.2 711.4L175.3 719.1L182.4 720.4L189.4 720.6L196.5 720.6L203.5 715.3L210.6 717.1L217.6 716.0L224.7 717.3L231.8 713.3L238.8 706.8L245.9 720.2L252.9 724.0L260.0 723.3L267.1 717.4L274.1 716.0L281.2 717.1L288.2 714.8L295.3 719.7L302.4 713.8L309.4 709.9L316.5 711.7L323.5 696.6L330.6 713.8L337.6 689.7L344.7 668.0L351.8 703.5L358.8 704.5L365.9 697.6L372.9 696.4L380.0 672.4L380 724z"/><path d="M20 724h360" class="rule"/><path class="edge" d="M20.0 723.5L27.1 723.7L34.1 718.4L41.2 720.9L48.2 721.7L55.3 719.1L62.4 720.1L69.4 716.1L76.5 719.7L83.5 720.2L90.6 720.6L97.6 717.3L104.7 722.9L111.8 723.7L118.8 718.4L125.9 718.9L132.9 717.6L140.0 718.1L147.1 720.4L154.1 718.7L161.2 716.6L168.2 711.4L175.3 719.1L182.4 720.4L189.4 720.6L196.5 720.6L203.5 715.3L210.6 717.1L217.6 716.0L224.7 717.3L231.8 713.3L238.8 706.8L245.9 720.2L252.9 724.0L260.0 723.3L267.1 717.4L274.1 716.0L281.2 717.1L288.2 714.8L295.3 719.7L302.4 713.8L309.4 709.9L316.5 711.7L323.5 696.6L330.6 713.8L337.6 689.7L344.7 668.0L351.8 703.5L358.8 704.5L365.9 697.6L372.9 696.4L380.0 672.4"/>
+<circle cx="344.7" cy="668.0" r="4" class="bar"/>
+<text x="334.7" y="673.0" class="" text-anchor="end">peak 341</text>
+<text x="20" y="744" class="small" text-anchor="start">a year ago</text>
+<text x="380" y="744" class="small" text-anchor="end">last week</text>
+</svg>

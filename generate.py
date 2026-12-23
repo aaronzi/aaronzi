@@ -157,6 +157,7 @@ text {{ font: {15 if w == WIDE else 14}px ui-monospace, SFMono-Regular, Menlo, C
 .mid {{ font-size: 20px; font-weight: 700 }}
 .user {{ font-size: 17px; font-weight: 700 }}
 .b {{ font-weight: 700 }}
+.number {{ font-weight: 700; fill: {t['ink']} }}
 .mini {{ font-size: 11.5px; fill: {t['dim']} }}
 .mini-name {{ font-size: 12.5px; font-weight: 700 }}
 .tag {{ font-size: 12px; font-weight: 700; fill: {t['accent']} }}
@@ -306,9 +307,10 @@ def repo_card(t, w, tech, name, lines, stars, forks, downloads, source, left, ri
         out += [text(x, 46 + 16 * i, line, "mini") for i, line in enumerate(wrapped)]
         y = 52 + 16 * reserved
     # shortcut: on COMPACT cards this line runs over at about 1,000 stars, drop the language icon there when a project gets close.
-    for name_, label in ((tech, "" if w == COMPACT else tech), ("star", f"{stars:,}"), ("fork", f"{forks:,}"), ("download", compact(downloads) + (f" {source}" if big else ""))):
-        out += [icon(round(x, 1), y - size + 3, name_, size, "dim"), text(round(x + size + 5, 1), y, label, cls)]
-        x += size + (5 + len(label) * char if label else 0) + (18 if big else 11)
+    unit = f" {source}" if big else ""
+    for name_, number, word in ((tech, "", "" if w == COMPACT else tech), ("star", f"{stars:,}", ""), ("fork", f"{forks:,}", ""), ("download", compact(downloads), unit)):
+        out += [icon(round(x, 1), y - size + 3, name_, size, "bar" if number else "dim"), text(round(x + size + 5, 1), y, f'<tspan class="number">{number}</tspan>{word}' if number else word, cls)]
+        x += size + (5 + len(number + word) * char if number or word else 0) + (18 if big else 11)
     title = f"{name}. {tech}. {' '.join(lines)} {stars} stars, {forks} forks, {compact(downloads)} {source}"
     return svg(w, y + 18, title, out, t, left, right)
 

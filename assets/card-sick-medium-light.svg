@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 299 114" width="299" height="114" role="img" aria-label="SICK. Sensors. Controls its internal logistics with BaSyx in several factories. ">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.0 0 200.0 109" width="200.0" height="109" role="img" aria-label="SICK. Sensors. Controls its internal logistics with BaSyx in several factories.">
 <style>
 text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
 .dim { fill: #59636e }
 .small { font-size: 13px; fill: #59636e }
 .logo { fill: #1f2328 }
+.faint { fill: #59636e }
 .name { font-size: 30px; font-weight: 700 }
 .big { font-size: 28px; font-weight: 700 }
 .mid { font-size: 20px; font-weight: 700 }
+.user { font-size: 17px; font-weight: 700 }
 .b { font-weight: 700 }
 .mini { font-size: 11.5px; fill: #59636e }
 .mini-name { font-size: 12.5px; font-weight: 700 }
@@ -22,11 +24,11 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 @keyframes blink { 50% { opacity: .5 } }
 @media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
 </style>
-<rect x="1" y="1" width="294" height="112" rx="12" fill="none" stroke="#d0d7de"/>
-<circle class="bar" cx="16" cy="20" r="3.5"/>
-<text x="25" y="24" class="mini" text-anchor="start">Sensors</text>
-<text x="12" y="50" class="mini-name" text-anchor="start">SICK</text>
-
-<text x="12" y="70" class="mini" text-anchor="start">Controls its internal logistics with</text>
-<text x="12" y="86" class="mini" text-anchor="start">BaSyx in several factories.</text>
+<rect x="1" y="1" width="194" height="107" rx="12" fill="none" stroke="#d0d7de"/>
+<circle class="bar" cx="16" cy="19" r="3.5"/>
+<text x="26" y="23" class="mini" text-anchor="start">Sensors</text>
+<text x="12" y="45" class="mini-name" text-anchor="start">SICK</text>
+<text x="12" y="64" class="mini" text-anchor="start">Controls its internal</text>
+<text x="12" y="80" class="mini" text-anchor="start">logistics with BaSyx in</text>
+<text x="12" y="96" class="mini" text-anchor="start">several factories.</text>
 </svg>

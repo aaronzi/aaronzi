@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 0 199 130" width="199" height="130" role="img" aria-label="HARTING. Connectors. Creates, provides and displays the Digital Twins of its products. ">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2.0 0 130.0 136" width="130.0" height="136" role="img" aria-label="HARTING. Connectors. Creates, provides and displays the Digital Twins of its products.">
 <style>
 text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
 .dim { fill: #59636e }
 .small { font-size: 13px; fill: #59636e }
 .logo { fill: #1f2328 }
+.faint { fill: #59636e }
 .name { font-size: 30px; font-weight: 700 }
 .big { font-size: 28px; font-weight: 700 }
 .mid { font-size: 20px; font-weight: 700 }
+.user { font-size: 17px; font-weight: 700 }
 .b { font-weight: 700 }
 .mini { font-size: 11.5px; fill: #59636e }
 .mini-name { font-size: 12.5px; font-weight: 700 }
@@ -22,12 +24,11 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 @keyframes blink { 50% { opacity: .5 } }
 @media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
 </style>
-<rect x="1" y="1" width="194" height="128" rx="12" fill="none" stroke="#d0d7de"/>
-<circle class="bar" cx="16" cy="20" r="3.5"/>
-<text x="25" y="24" class="mini" text-anchor="start">Connectors</text>
-<text x="12" y="50" class="mini-name" text-anchor="start">HARTING</text>
-
-<text x="12" y="70" class="mini" text-anchor="start">Creates, provides and</text>
-<text x="12" y="86" class="mini" text-anchor="start">displays the Digital</text>
-<text x="12" y="102" class="mini" text-anchor="start">Twins of its products.</text>
+<rect x="1" y="1" width="124" height="134" rx="12" fill="none" stroke="#d0d7de"/>
+<text x="9" y="24" class="mini-name" text-anchor="start">HARTING</text>
+<text x="9" y="43" class="mini" text-anchor="start">Creates,</text>
+<text x="9" y="59" class="mini" text-anchor="start">provides and</text>
+<text x="9" y="75" class="mini" text-anchor="start">displays the</text>
+<text x="9" y="91" class="mini" text-anchor="start">Digital Twins of</text>
+<text x="9" y="107" class="mini" text-anchor="start">its products.</text>
 </svg>

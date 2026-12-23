@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 0 422 190" width="422" height="190" role="img" aria-label="BaSyx AAS Web UI. Vue. The web app for viewing and managing Digital Twins. 37 stars, 55 forks, 1.4M Docker pulls">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 0 422 132" width="422" height="132" role="img" aria-label="BaSyx AAS Web UI. Vue. The web app for viewing and managing Digital Twins. 37 stars, 55 forks, 1.4M Docker pulls">
 <style>
 text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f0f6fc }
 .dim { fill: #9198a1 }
 .small { font-size: 13px; fill: #9198a1 }
 .logo { fill: #f0f6fc }
+.faint { fill: #9198a1 }
 .name { font-size: 30px; font-weight: 700 }
 .big { font-size: 28px; font-weight: 700 }
 .mid { font-size: 20px; font-weight: 700 }
+.user { font-size: 17px; font-weight: 700 }
 .b { font-weight: 700 }
 .mini { font-size: 11.5px; fill: #9198a1 }
 .mini-name { font-size: 12.5px; font-weight: 700 }
@@ -22,11 +24,9 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 @keyframes blink { 50% { opacity: .5 } }
 @media (prefers-reduced-motion: reduce) { .wire, .live { animation: none } }
 </style>
-<rect x="1" y="1" width="416" height="188" rx="12" fill="none" stroke="#3d444d"/>
-<path class="logo" transform="translate(20 19) scale(0.667)" d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/>
-<text x="42" y="32" class="small" text-anchor="start">Vue</text>
-<text x="20" y="64" class="mid" text-anchor="start">BaSyx AAS Web UI</text>
-<svg x="362" y="18" width="36" height="36" viewBox="0 0 1000 1000">
+<rect x="1" y="1" width="416" height="130" rx="12" fill="none" stroke="#3d444d"/>
+<text x="20" y="38" class="mid" text-anchor="start">BaSyx AAS Web UI</text>
+<svg x="362" y="16" width="36" height="36" viewBox="0 0 1000 1000">
   <defs>
     <linearGradient id="gray-layer" gradientUnits="userSpaceOnUse" x1="299.5347" y1="533.1815" x2="704.0945" y2="937.7413">
       <stop offset="0" stop-color="#929497" stop-opacity="0"/>
@@ -45,12 +45,14 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
   <path fill="url(#cyan-layer)" d="M547.25,251.01L858.59,454.9c33.22,21.76,33.22,70.44,0,92.2L547.25,750.99c-27.6,18.07-63.28,18.07-90.87,0L145.04,547.1c-33.22-21.76-33.22-70.44,0-92.2l311.33-203.89C483.97,232.94,519.66,232.94,547.25,251.01z"/>
   <path fill="url(#orange-layer)" d="M547.25,16.55l311.33,203.89c33.22,21.76,33.22,70.44,0,92.2L547.25,516.52c-27.6,18.07-63.28,18.07-90.87,0L145.04,312.64c-33.22-21.76-33.22-70.44,0-92.2L456.38,16.55C483.97-1.52,519.66-1.52,547.25,16.55z"/>
 </svg>
-<text x="20" y="90" class="dim" text-anchor="start">The web app for viewing and managing</text>
-<text x="20" y="110" class="dim" text-anchor="start">Digital Twins.</text>
-<text x="20" y="152" class="mid" text-anchor="start">37</text>
-<text x="20" y="172" class="small" text-anchor="start">stars</text>
-<text x="150" y="152" class="mid" text-anchor="start">55</text>
-<text x="150" y="172" class="small" text-anchor="start">forks</text>
-<text x="280" y="152" class="mid" text-anchor="start">1.4M</text>
-<text x="280" y="172" class="small" text-anchor="start">Docker pulls</text>
+<text x="20" y="64" class="dim" text-anchor="start">The web app for viewing and managing</text>
+<text x="20" y="84" class="dim" text-anchor="start">Digital Twins.</text>
+<path class="faint" transform="translate(20 101) scale(0.667)" d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z"/>
+<text x="41" y="114" class="small" text-anchor="start">Vue</text>
+<path class="faint" transform="translate(82.5 101) scale(0.667)" d="M12 .25a.75.75 0 0 1 .673.418l3.058 6.197 6.839.994a.75.75 0 0 1 .415 1.279l-4.948 4.823 1.168 6.811a.751.751 0 0 1-1.088.791L12 18.347l-6.117 3.216a.75.75 0 0 1-1.088-.79l1.168-6.812-4.948-4.823a.75.75 0 0 1 .416-1.28l6.838-.993L11.328.668A.75.75 0 0 1 12 .25Zm0 2.445L9.44 7.882a.75.75 0 0 1-.565.41l-5.725.832 4.143 4.038a.748.748 0 0 1 .215.664l-.978 5.702 5.121-2.692a.75.75 0 0 1 .698 0l5.12 2.692-.977-5.702a.748.748 0 0 1 .215-.664l4.143-4.038-5.725-.831a.75.75 0 0 1-.565-.41L12 2.694Z"/>
+<text x="103.5" y="114" class="small" text-anchor="start">37</text>
+<path class="faint" transform="translate(137.2 101) scale(0.667)" d="M8.75 19.25a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0ZM15 4.75a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0Zm-12.5 0a3.25 3.25 0 1 1 6.5 0 3.25 3.25 0 0 1-6.5 0ZM5.75 6.5a1.75 1.75 0 1 0-.001-3.501A1.75 1.75 0 0 0 5.75 6.5ZM12 21a1.75 1.75 0 1 0-.001-3.501A1.75 1.75 0 0 0 12 21Zm6.25-14.5a1.75 1.75 0 1 0-.001-3.501A1.75 1.75 0 0 0 18.25 6.5Z M6.5 7.75v1A2.25 2.25 0 0 0 8.75 11h6.5a2.25 2.25 0 0 0 2.25-2.25v-1H19v1a3.75 3.75 0 0 1-3.75 3.75h-6.5A3.75 3.75 0 0 1 5 8.75v-1Z M11.25 16.25v-5h1.5v5h-1.5Z"/>
+<text x="158.2" y="114" class="small" text-anchor="start">55</text>
+<path class="faint" transform="translate(191.8 101) scale(0.667)" d="M4.75 17.25a.75.75 0 0 1 .75.75v2.25c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V18a.75.75 0 0 1 1.5 0v2.25A1.75 1.75 0 0 1 18.25 22H5.75A1.75 1.75 0 0 1 4 20.25V18a.75.75 0 0 1 .75-.75Z M5.22 9.97a.749.749 0 0 1 1.06 0l4.97 4.969V2.75a.75.75 0 0 1 1.5 0v12.189l4.97-4.969a.749.749 0 1 1 1.06 1.06l-6.25 6.25a.749.749 0 0 1-1.06 0l-6.25-6.25a.749.749 0 0 1 0-1.06Z"/>
+<text x="212.8" y="114" class="small" text-anchor="start">1.4M Docker pulls</text>
 </svg>

@@ -21,6 +21,15 @@ JAVA_IMAGES = (
     "aas-environment", "aas-repository", "submodel-repository", "conceptdescription-repository", "aas-discovery", "aasxfileserver",
     "digitaltwinregistry", "submodel-service", *(f"{r}-registry-{v}" for r in ("aas", "submodel") for v in ("log-mem", "log-mongodb", "kafka-mem", "kafka-mongodb")),
 )
+# key: industry, name, what they do with BaSyx
+USERS = {
+    "bmw": ("Automotive", "BMW Group", "Finds Digital Twins in Catena-X with a registry built on BaSyx."),
+    "harting": ("Connectors", "HARTING", "Creates, provides and displays the Digital Twins of its products."),
+    "festo": ("Automation", "Festo", "Shares Digital Twins of its components in a BaSyx repository."),
+    "wago": ("Electrical connections", "WAGO", "Shows the Digital Twins of its products in the BaSyx web UI."),
+    "sick": ("Sensors", "SICK", "Controls its internal logistics with BaSyx in several factories."),
+    "zf": ("Automotive", "ZF", "Cut commissioning on a prototype line from about 14 days to 10 minutes."),
+}
 # key: name, name on narrow screens, technology
 MAINTAINED = {
     "helm": ("BaSyx Helm charts", "Helm charts", "Helm"),
@@ -31,6 +40,7 @@ MAINTAINED = {
     "aasx-ts": ("AASX for TypeScript", "AASX files", "TypeScript"),
 }
 # Logo paths from Simple Icons 16.41.0 (CC0), LinkedIn from 13.21.0, email drawn by hand. C# uses the .NET logo, Java the OpenJDK logo.
+# star, fork and download are GitHub Octicons (MIT, Copyright GitHub Inc.).
 with open("icons.json", encoding="utf-8") as icons:
     ICONS = json.load(icons)
 
@@ -142,9 +152,11 @@ text {{ font: {15 if w == WIDE else 14}px ui-monospace, SFMono-Regular, Menlo, C
 .dim {{ fill: {t['dim']} }}
 .small {{ font-size: 13px; fill: {t['dim']} }}
 .logo {{ fill: {t['ink']} }}
+.faint {{ fill: {t['dim']} }}
 .name {{ font-size: {34 if w == WIDE else 30}px; font-weight: 700 }}
-.big {{ font-size: {34 if w == WIDE else 28}px; font-weight: 700 }}
+.big {{ font-size: 28px; font-weight: 700 }}
 .mid {{ font-size: 20px; font-weight: 700 }}
+.user {{ font-size: 17px; font-weight: 700 }}
 .b {{ font-weight: 700 }}
 .mini {{ font-size: 11.5px; fill: {t['dim']} }}
 .mini-name {{ font-size: 12.5px; font-weight: 700 }}
@@ -246,9 +258,9 @@ def twin(t, w):
     return svg(w, y + 30, title, out, t)
 
 
-def card(t, kicker, name, lines, metrics=(), w=CARD, mark="", tech=None, left=0, right=0):
-    dot = icon(20, 19, tech) if tech else f'<circle class="{"live" if mark else "bar"}" cx="24" cy="27" r="4"/>'
-    out = [dot, text(42 if tech else 36, 32, kicker, "small"), text(20, 64, name, "mid"), mark]
+def card(t, kicker, name, lines, metrics=(), w=CARD, mark="", left=0, right=0):
+    dot = f'<circle class="{"live" if mark else "bar"}" cx="24" cy="27" r="4"/>'
+    out = [dot, text(36, 32, kicker, "small"), text(20, 64, name, "mid"), mark]
     out += [text(20, 90 + 20 * i, line, "dim") for i, line in enumerate(lines)]
     y = 90 + 20 * len(lines)
     for i, (value, label) in enumerate(metrics):
@@ -262,12 +274,12 @@ def card(t, kicker, name, lines, metrics=(), w=CARD, mark="", tech=None, left=0,
 SHORT = {"Connecting brownfield machines": "Brownfield machines"}
 
 
-def compact_card(t, w, kicker, name, lines, metrics=(), mark="", tech=None, left=0, right=0):
+def compact_card(t, w, kicker, name, lines, metrics=(), mark="", left=0, right=0):
     """Card for half of a narrow (COMPACT) or middle (MEDIUM) README column."""
     wrapped, reserved = textwrap.wrap(" ".join(lines), (w - 24) // 7), 4 if w == COMPACT else 3
     assert len(wrapped) <= reserved, name
-    dot = icon(12, 13, tech, 13) if tech else f'<circle class="{"live" if mark else "bar"}" cx="16" cy="20" r="3.5"/>'
-    out = [dot, text(30 if tech else 25, 24, kicker, "mini"), text(12, 50, SHORT.get(name, name) if w == COMPACT else name, "mini-name"), mark]
+    dot = f'<circle class="{"live" if mark else "bar"}" cx="16" cy="20" r="3.5"/>'
+    out = [dot, text(25, 24, kicker, "mini"), text(12, 50, SHORT.get(name, name) if w == COMPACT else name, "mini-name"), mark]
     out += [text(12, 70 + 16 * i, line, "mini") for i, line in enumerate(wrapped)]
     y = 70 + 16 * reserved
     for i, (value, label) in enumerate(metrics):
@@ -277,6 +289,43 @@ def compact_card(t, w, kicker, name, lines, metrics=(), mark="", tech=None, left
             out += [text(12 + 92 * i, y + 10, value, "mini-name"), text(12 + 92 * i, y + 26, label, "mini")]
     title = f"{name}. {kicker}. {' '.join(lines)} " + ", ".join(f"{v} {l}" for v, l in metrics)
     return svg(w, y + ((56 if w == COMPACT else 38) if metrics else -4), title, out, t, left, right)
+
+
+def repo_card(t, w, tech, name, lines, stars, forks, downloads, source, left, right):
+    """Like GitHub's own repository cards: language, stars, forks and downloads share one line."""
+    big = w == CARD
+    x, size, cls, char = (20, 16, "small", 7.83) if big else (12, 13, "mini", 6.93)
+    if big:
+        out = [text(x, 38, name, "mid"), logo(362, 16, 36, 36, "basyx")]
+        out += [text(x, 64 + 20 * i, line, "dim") for i, line in enumerate(lines)]
+        y = 114
+    else:
+        wrapped, reserved = textwrap.wrap(" ".join(lines), (w - 24) // 7), 4 if w == COMPACT else 2
+        assert len(wrapped) <= reserved, name
+        # The longest names need the whole width of a COMPACT card.
+        out = [text(x, 26, name, "mini-name"), logo(w - 34, 8, 22, 22, "basyx") if w == MEDIUM else ""]
+        out += [text(x, 46 + 16 * i, line, "mini") for i, line in enumerate(wrapped)]
+        y = 52 + 16 * reserved
+    for name_, label in ((tech, "" if w == COMPACT else tech), ("star", f"{stars:,}"), ("fork", f"{forks:,}"), ("download", compact(downloads) + ("" if w == COMPACT else " " + (source if big else source.split()[0])))):
+        out += [icon(round(x, 1), y - size + 3, name_, size, "faint"), text(round(x + size + 5, 1), y, label, cls)]
+        x += size + (5 + len(label) * char if label else 0) + (18 if big else 11)
+    assert x < w, name
+    title = f"{name}. {tech}. {' '.join(lines)} {stars} stars, {forks} forks, {compact(downloads)} {source}"
+    return svg(w, y + 18, title, out, t, left, right)
+
+
+def user_card(t, w, kicker, name, story, left, right):
+    """Three per row."""
+    big, narrow = w == THIRD, w == COMPACT_THIRD
+    x, step, cls, char = (16, 19, "small", 8) if big else (9 if narrow else 12, 16, "mini", 7)
+    wrapped, reserved = textwrap.wrap(story, (w - 2 * x + 4) // char), 6 if narrow else 3
+    assert len(wrapped) <= reserved, (name, w, wrapped)
+    # The industry does not fit on the narrowest cards.
+    out = [] if narrow else [f'<circle class="bar" cx="{x + 4}" cy="{24 if big else 19}" r="3.5"/>', text(x + 14, 28 if big else 23, kicker, cls)]
+    y = 24 if narrow else 56 if big else 45
+    out.append(text(x, y, name, "user" if big else "mini-name"))
+    out += [text(x, y + step + 3 + step * i, line, cls) for i, line in enumerate(wrapped)]
+    return svg(w, y + step * reserved + 16, f"{name}. {kicker}. {story}", out, t, left, right)
 
 
 def mini_card(t, w, name, tech, left, right):
@@ -306,40 +355,37 @@ def cards(s, t):
 
     result = {}
 
-    def add(key, kicker, name, lines, metrics=(), mark="", small_mark=(), tech=None):
+    def add(key, kicker, name, lines, metrics=(), mark="", small_mark=()):
         """Cards are added in reading order: left, right, left, right."""
         is_left = len(result) % 6 == 0
-        result[key] = card(t, kicker, name, lines, metrics, mark=mark, tech=tech, left=0 if is_left else 4, right=4 if is_left else 0)
+        result[key] = card(t, kicker, name, lines, metrics, mark=mark, left=0 if is_left else 4, right=4 if is_left else 0)
         for size, w in (("medium", MEDIUM), ("compact", COMPACT)):
             result[f"{key}-{size}"] = compact_card(
                 t, w, kicker.split(",")[0] if mark else kicker, name, lines, metrics, logo(w - 12 - small_mark[1], 10, *small_mark[1:], small_mark[0]) if small_mark else "",
-                tech, 0 if is_left else 3, 3 if is_left else 0,
+                0 if is_left else 3, 3 if is_left else 0,
             )
 
-    small_basyx = ("basyx", 24, 24)
     add("basyx", lead, "Eclipse BaSyx", ("Servers, SDKs and user interfaces for", "running Digital Twins based on the AAS."),
-        [(s["stars"][0], "stars"), (s["repos"][0], "repositories"), (compact(s["pulls"]), "Docker pulls")], logo(350, 18, 48, 48, "basyx"), small_basyx)
+        [(s["stars"][0], "stars"), (s["repos"][0], "repositories"), (compact(s["pulls"]), "Docker pulls")], logo(350, 18, 48, 48, "basyx"), ("basyx", 24, 24))
     add("aascw", lead, "Eclipse AAS Core Works", ("Formalizes the AAS metamodel and", "generates matching SDKs from it."),
         [(s["stars"][1], "stars"), (s["repos"][1], "repositories"), (6, "SDK languages")], languages)
     for key, (_, name, lines, images, tech) in REPOS.items():
-        stars, forks, downloads = s["cards"][key]
-        metrics = [(stars, "stars"), (forks, "forks"), (compact(downloads), "Docker pulls" if images else "npm per year")]
-        add(key, tech, name, lines, metrics, logo(362, 18, 36, 36, "basyx"), small_basyx, tech)
+        is_left = len(result) % 6 == 0
+        for size, w, gap in (("", CARD, 4), ("-medium", MEDIUM, 3), ("-compact", COMPACT, 3)):
+            result[f"{key}{size}"] = repo_card(t, w, tech, name, lines, *s["cards"][key], "Docker pulls" if images else "npm/yr", 0 if is_left else gap, gap if is_left else 0)
     add("legacy", "ETFA 2023, first author", "Connecting brownfield machines", ("How data from existing equipment gets", "into a Digital Twin, using OPC UA."))
     add("testing", "ICPS 2025, co-author", "Testing the twin", ("A tool that checks automatically if a", "twin follows the standard."))
     add("semantics", "ETFA 2026, co-author", "Giving data a meaning", ("The Semantic Hub: permanent, open", "identifiers for industrial terms."))
     add("bridges", "ICPS 2025, co-author", "Beyond the factory", ("Digital Twins that help monitor", "ageing bridges."))
-    add("bmw", "Automotive", "BMW Group", ("Finds Digital Twins in Catena-X", "with a registry built on BaSyx."))
-    add("harting", "Connectors", "HARTING", ("Creates, provides and displays the", "Digital Twins of its products."))
-    add("festo", "Automation", "Festo", ("Shares Digital Twins of its", "components in a BaSyx repository."))
-    add("wago", "Electrical connections", "WAGO", ("Shows the Digital Twins of its", "products in the BaSyx web UI."))
-    add("sick", "Sensors", "SICK", ("Controls its internal logistics", "with BaSyx in several factories."))
-    add("zf", "Automotive", "ZF", ("Cut commissioning on a prototype line", "from about 14 days to 10 minutes."))
     spec = list(zip(s["spec"], ("merged PRs", "PRs reviewed", "open PRs")))
     for name, detail in (("Email", "Get in touch"), ("LinkedIn", "Professional profile"), ("ORCID", "List of publications"), ("ResearchGate", "Research profile")):
         is_left = len(result) % 6 == 0
         for size, w, gap in (("", CARD, 4), ("-medium", MEDIUM, 3), ("-compact", COMPACT, 3)):
             result[f"{name.lower()}{size}"] = link_card(t, w, name, detail, 0 if is_left else gap, gap if is_left else 0)
+    for i, (key, story) in enumerate(USERS.items()):
+        for size, w, gap in (("", THIRD, 5), ("-medium", MEDIUM_THIRD, 4), ("-compact", COMPACT_THIRD, 4)):
+            left = gap * (i % 3) / 2
+            result[f"{key}{size}"] = user_card(t, w, *story, left, gap - left)
     for i, (key, (name, short, tech)) in enumerate(MAINTAINED.items()):
         for size, w, gap in (("", THIRD, 5), ("-medium", MEDIUM_THIRD, 4), ("-compact", COMPACT_THIRD, 4)):
             left = gap * (i % 3) / 2
@@ -365,7 +411,7 @@ def bars(x, y, w, label_w, heading, rows, last_note=""):
 
 def trend(x, y, w, weeks):
     """Weekly contributions as a line. The highest week is the only labelled point."""
-    top, height, peak = y + 40, 90, max(weeks)
+    top, height, peak = y + 36, 56, max(weeks)
     points = [(round(x + i * w / (len(weeks) - 1), 1), round(top + height - v / peak * height, 1)) for i, v in enumerate(weeks)]
     line = "L".join(f"{px} {py}" for px, py in points)
     px, py = points[weeks.index(peak)]
@@ -382,19 +428,19 @@ def trend(x, y, w, weeks):
 
 def operational(s, t, w):
     m = 28 if w == WIDE else 20
-    columns = 3 if w == WIDE else 2
+    columns = 6 if w == WIDE else 3
     step = (w - 2 * m + 8) // columns
     out = [
         tag(m, 42, "SM"), text(m + 52, 42, "OperationalData", "b"),
         f'<circle class="live" cx="{w - m - 114}" cy="37" r="4"/>', text(w - m, 42, "updated daily", "small", "end"),
     ]
     tiles = [
-        (compact(s["pulls"]), "BaSyx Docker pulls"), (compact(s["npm"]), "npm downloads / yr"), (compact(s["merged"]), "my merged PRs"),
-        (compact(s["reviewed"]), "PRs I reviewed"), (compact(s["contributions"]), "contributions / yr"), (compact(s["papers"]), "papers"),
+        (compact(s["pulls"]), "Docker pulls", "of BaSyx"), (compact(s["npm"]), "npm downloads", "past year"), (compact(s["merged"]), "merged PRs", "in total"),
+        (compact(s["reviewed"]), "reviewed PRs", "in total"), (compact(s["contributions"]), "contributions", "past year"), (compact(s["papers"]), "papers", "published"),
     ]
-    for i, (value, label) in enumerate(tiles):
+    for i, (value, label, period) in enumerate(tiles):
         x, y = m + i % columns * step, 64 + i // columns * 92
-        out += [panel(x, y, step - 8, 84), text(x + 16, y + 44, value, "big"), text(x + 16, y + 68, label, "small")]
+        out += [panel(x, y, step - 8, 84), text(x + 12, y + 36, value, "big"), text(x + 12, y + 56, label, "mini"), text(x + 12, y + 72, period, "mini")]
     y = 64 + len(tiles) // columns * 92 + 32
     years, by_project = ("Merged PRs per year", s["years"], " so far"), ("Merged PRs by project", s["projects"])
     if w == WIDE:
@@ -406,9 +452,9 @@ def operational(s, t, w):
         out += bars(m, y, w - 2 * m, 90, *by_project)
         y += 18 + len(s["projects"]) * 28 + 32
     out += trend(m, y, w - 2 * m, s["weeks"])
-    title = ("; ".join(f"{v} {l}" for v, l in tiles) + ". Merged pull requests per year: " + ", ".join(f"{k}: {v}" for k, v in s["years"].items())
+    title = ("; ".join(f"{v} {l} {p}" for v, l, p in tiles) + ". Merged pull requests per year: " + ", ".join(f"{k}: {v}" for k, v in s["years"].items())
              + ". By project: " + ", ".join(f"{k}: {v}" for k, v in s["projects"].items()) + f". Busiest week: {max(s['weeks'])} contributions.")
-    return svg(w, y + 172, title, out, t)
+    return svg(w, y + 134, title, out, t)
 
 
 if __name__ == "__main__":

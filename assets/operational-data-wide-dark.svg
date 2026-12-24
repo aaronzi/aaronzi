@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 512" width="840" height="512" role="img" aria-label="5.5M Docker pulls of BaSyx; 46k npm downloads past year; 1,058 merged PRs in total; 684 reviewed PRs in total; 3,431 contributions past year; 17 papers published. Merged pull requests per year: 2022: 16, 2023: 18, 2024: 85, 2025: 162, 2026: 776. By project: BaSyx: 862, AAS Core: 125, AAS specs: 44, Other: 27. Busiest week: 341 contributions.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 512" width="840" height="512" role="img" aria-label="5.5M Docker pulls of BaSyx; 47k npm downloads past year; 1,065 merged PRs in total; 686 reviewed PRs in total; 3,457 contributions past year; 17 papers published. Merged pull requests per year: 2022: 16, 2023: 18, 2024: 85, 2025: 162, 2026: 783. By project: BaSyx: 869, AAS Core: 125, AAS specs: 44, Other: 27. Busiest week: 341 contributions.">
 <style>
 text { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f0f6fc }
 .dim { fill: #9198a1 }
@@ -34,19 +34,19 @@ text { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 <text x="40" y="120" class="mini" text-anchor="start">Docker pulls</text>
 <text x="40" y="136" class="mini" text-anchor="start">of BaSyx</text>
 <rect x="160" y="64" width="124" height="84" rx="8" class="panel"/>
-<text x="172" y="100" class="big" text-anchor="start">46k</text>
+<text x="172" y="100" class="big" text-anchor="start">47k</text>
 <text x="172" y="120" class="mini" text-anchor="start">npm downloads</text>
 <text x="172" y="136" class="mini" text-anchor="start">past year</text>
 <rect x="292" y="64" width="124" height="84" rx="8" class="panel"/>
-<text x="304" y="100" class="big" text-anchor="start">1,058</text>
+<text x="304" y="100" class="big" text-anchor="start">1,065</text>
 <text x="304" y="120" class="mini" text-anchor="start">merged PRs</text>
 <text x="304" y="136" class="mini" text-anchor="start">in total</text>
 <rect x="424" y="64" width="124" height="84" rx="8" class="panel"/>
-<text x="436" y="100" class="big" text-anchor="start">684</text>
+<text x="436" y="100" class="big" text-anchor="start">686</text>
 <text x="436" y="120" class="mini" text-anchor="start">reviewed PRs</text>
 <text x="436" y="136" class="mini" text-anchor="start">in total</text>
 <rect x="556" y="64" width="124" height="84" rx="8" class="panel"/>
-<text x="568" y="100" class="big" text-anchor="start">3,431</text>
+<text x="568" y="100" class="big" text-anchor="start">3,457</text>
 <text x="568" y="120" class="mini" text-anchor="start">contributions</text>
 <text x="568" y="136" class="mini" text-anchor="start">past year</text>
 <rect x="688" y="64" width="124" height="84" rx="8" class="panel"/>
@@ -61,21 +61,21 @@ text { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 <path d="M84 234h2q4 0 4 4v10q0 4 -4 4h-2z" class="bar"/>
 <text x="100" y="248" class="" text-anchor="start">18</text>
 <text x="28" y="276" class="dim" text-anchor="start">2024</text>
-<path d="M84 262h21q4 0 4 4v10q0 4 -4 4h-21z" class="bar"/>
-<text x="119" y="276" class="" text-anchor="start">85</text>
+<path d="M84 262h20q4 0 4 4v10q0 4 -4 4h-20z" class="bar"/>
+<text x="118" y="276" class="" text-anchor="start">85</text>
 <text x="28" y="304" class="dim" text-anchor="start">2025</text>
-<path d="M84 290h43q4 0 4 4v10q0 4 -4 4h-43z" class="bar"/>
-<text x="141" y="304" class="" text-anchor="start">162</text>
+<path d="M84 290h42q4 0 4 4v10q0 4 -4 4h-42z" class="bar"/>
+<text x="140" y="304" class="" text-anchor="start">162</text>
 <text x="28" y="332" class="dim" text-anchor="start">2026</text>
 <path d="M84 318h220q4 0 4 4v10q0 4 -4 4h-220z" class="bar"/>
-<text x="318" y="332" class="" text-anchor="start">776 so far</text>
+<text x="318" y="332" class="" text-anchor="start">783 so far</text>
 <text x="432" y="188" class="b" text-anchor="start">Merged PRs by project</text>
 <text x="432" y="220" class="dim" text-anchor="start">BaSyx</text>
 <path d="M528 206h180q4 0 4 4v10q0 4 -4 4h-180z" class="bar"/>
-<text x="722" y="220" class="" text-anchor="start">862</text>
+<text x="722" y="220" class="" text-anchor="start">869</text>
 <text x="432" y="248" class="dim" text-anchor="start">AAS Core</text>
-<path d="M528 234h23q4 0 4 4v10q0 4 -4 4h-23z" class="bar"/>
-<text x="565" y="248" class="" text-anchor="start">125</text>
+<path d="M528 234h22q4 0 4 4v10q0 4 -4 4h-22z" class="bar"/>
+<text x="564" y="248" class="" text-anchor="start">125</text>
 <text x="432" y="276" class="dim" text-anchor="start">AAS specs</text>
 <path d="M528 262h5q4 0 4 4v10q0 4 -4 4h-5z" class="bar"/>
 <text x="547" y="276" class="" text-anchor="start">44</text>

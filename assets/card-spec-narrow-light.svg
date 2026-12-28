@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" width="400" height="190" role="img" aria-label="AAS API specification. Contributor, IDTA. The interface that AAS servers and clients from every vendor share. 44 merged PRs, 20 PRs reviewed, 5 open PRs">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" width="400" height="190" role="img" aria-label="AAS API specification. Contributor, IDTA. The interface that AAS servers and clients from every vendor share. 44 merged PRs, 21 PRs reviewed, 5 open PRs">
 <style>
 text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
 .dim { fill: #59636e }
@@ -51,7 +51,7 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 <text x="20" y="110" class="dim" text-anchor="start">clients from every vendor share.</text>
 <text x="20" y="152" class="mid" text-anchor="start">44</text>
 <text x="20" y="172" class="small" text-anchor="start">merged PRs</text>
-<text x="150" y="152" class="mid" text-anchor="start">20</text>
+<text x="150" y="152" class="mid" text-anchor="start">21</text>
 <text x="150" y="172" class="small" text-anchor="start">PRs reviewed</text>
 <text x="280" y="152" class="mid" text-anchor="start">5</text>
 <text x="280" y="172" class="small" text-anchor="start">open PRs</text>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 299 156" width="299" height="156" role="img" aria-label="Eclipse BaSyx. Project lead. Servers, SDKs and user interfaces for running Digital Twins based on the AAS. 460 stars, 32 repositories, 5.5M Docker pulls">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 299 156" width="299" height="156" role="img" aria-label="Eclipse BaSyx. Project lead. Servers, SDKs and user interfaces for running Digital Twins based on the AAS. 460 stars, 32 repositories, 5.6M Docker pulls">
 <style>
 text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f0f6fc }
 .dim { fill: #9198a1 }
@@ -54,6 +54,6 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 <text x="12" y="144" class="mini" text-anchor="start">stars</text>
 <text x="104" y="128" class="mini-name" text-anchor="start">32</text>
 <text x="104" y="144" class="mini" text-anchor="start">repositories</text>
-<text x="196" y="128" class="mini-name" text-anchor="start">5.5M</text>
+<text x="196" y="128" class="mini-name" text-anchor="start">5.6M</text>
 <text x="196" y="144" class="mini" text-anchor="start">Docker pulls</text>
 </svg>
